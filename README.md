@@ -1,9 +1,9 @@
 # whatif-media
 
-Finished episodes of **History's Closest Calls** (YouTube Shorts, 1080×1920), published for scheduling tools such as Metricool.
+Finished episodes of **History's Closest Calls** (YouTube Shorts, 1080×1920), kept here so scheduling tools such as Metricool can download them from a public link.
 The production code lives in a separate private repository; this one holds only the final files.
 
-Each episode is a GitHub Release tagged `epNN-<clip>` (e.g. `ep12-c18_hero`) with these assets:
+Each episode has a folder `episodes/epNN_<clip>/` with:
 
 | File | What |
 |---|---|
@@ -11,9 +11,9 @@ Each episode is a GitHub Release tagged `epNN-<clip>` (e.g. `ep12-c18_hero`) wit
 | `<clip>_cover.jpg` | thumbnail |
 | `<clip>_title.txt` | YouTube title |
 | `<clip>_description.txt` | YouTube description (with hashtags) |
-| `<clip>.json` | all of the above in one file |
+| `<clip>.json` | all of the above, plus the direct links |
 
-Direct download link of an asset:
-`https://github.com/sokmenemre00-ai/whatif-media/releases/download/<tag>/<file>`
+Direct download link of a file:
+`https://raw.githubusercontent.com/sokmenemre00-ai/whatif-media/main/episodes/epNN_<clip>/<file>`
 
-`episodes.json` lists every episode with those links.
+`episodes.json` lists every episode, newest first, with those links.
